@@ -1,6 +1,6 @@
 # Recent Tab Switcher: Privacy Policy
 
-**Effective date:** 11 December 2026
+**Effective date:** 12 December 2026
 
 Recent Tab Switcher is a Chrome extension that lets you switch between your most
 recently used tabs, with page previews. This policy explains what the extension
@@ -60,11 +60,10 @@ tabs, browsing history and previews never are.
 
 | Permission | What it's used for |
 | --- | --- |
-| Tabs | Reading the titles, addresses and icons of open tabs, and switching between them |
 | Storage | Keeping your settings, the recent-tab list and page previews, as described above |
 | Scripting | Showing the switcher on top of the page you're on when you press the shortcut |
 | Favicon | Showing each tab's site icon from Chrome's own icon cache |
-| Access to all sites | Taking page previews and showing the switcher on any website |
+| Access to all sites | Taking page previews, showing the switcher on any website, and showing the title and address of each recent tab |
 
 ## Chrome Web Store User Data Policy
 
